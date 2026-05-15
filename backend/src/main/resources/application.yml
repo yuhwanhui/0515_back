@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: smart-factory-phm-backend
+  profiles:
+    active: local
+    group:
+      # Host backend + Docker infra (docker-compose.local-infra.yml)
+      local-docker:
+        - local
+        - local-infra
